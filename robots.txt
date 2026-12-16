@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://musesaddam.github.io/david-lloyd-membership-fees-explained/sitemap.xml
